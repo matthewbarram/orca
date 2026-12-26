@@ -32,6 +32,6 @@ export function assertNotAnotherBots(
   }
   const owner = context.runtime.bots.list().find((entry) => entry.id === ownerId)?.name ?? ownerId
   throw new InvalidArgumentError(
-    `That automation belongs to the bot ${owner}. A bot can edit or remove only its own; do this from your own terminal or the desktop app.`
+    `That automation belongs to the bot ${owner}. A bot can edit or remove only its own. Ask your owner to do this in the desktop app.`
   )
 }
